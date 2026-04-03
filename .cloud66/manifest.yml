@@ -1,0 +1,9 @@
+production:
+  rails:
+    configuration:
+      ruby_version: 3.4.9
+
+  mysql:
+    configuration:
+      version: 8.4
+      encoding: utf8mb4
